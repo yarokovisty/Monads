@@ -13,5 +13,6 @@ plugins {
 include(
     ":either",
     ":maybe",
+    ":reader",
     ":state",
 )
