@@ -13,4 +13,5 @@ plugins {
 include(
     ":either",
     ":maybe",
+    ":state",
 )
